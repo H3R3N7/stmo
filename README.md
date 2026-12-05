@@ -1,7 +1,7 @@
-# Static site mirror
+# Static site
 
-A fully static, offline site whose layout is based on the core pages of
-<https://revanced.app/>, adapted for 海口实验中学科技社 (HKEMS-STMO): local
+A fully static, offline site whose layout takes inspiration from the main pages of 
+<[https://revanced.app/](https://github.com/ReVanced/revanced-website)>, adapted for 海口实验中学科技社 (HKEMS-STMO): local
 assets only, relative paths, a day/night theme switch, and announcement pages
 built from the club's own documents.
 
@@ -63,3 +63,4 @@ per-page CSS, validates that all local links and assets resolve, and rewrites
 - No external requests are made by the pages themselves, except the embedded
   bilibili player on `pages/bd7qbg.html` and the announcement document links.
 - Theme choice is stored in `localStorage` under `theme`.
+- This project has nothing to do with the Revanced project(本项目与Revanced项目无关)
