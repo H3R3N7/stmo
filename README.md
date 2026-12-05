@@ -1,7 +1,7 @@
 # Static site
 
 A fully static, offline site whose layout takes inspiration from the main pages of 
-<[https://revanced.app/](https://github.com/ReVanced/revanced-website)>, adapted for 海口实验中学科技社 (HKEMS-STMO): local
+<[Revanced](https://github.com/ReVanced/revanced-website)>, adapted for 海口实验中学科技社 (HKEMS-STMO): local
 assets only, relative paths, a day/night theme switch, and announcement pages
 built from the club's own documents.
 
